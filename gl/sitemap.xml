@@ -2,19 +2,6 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://distritozero.gal/p/lalin-en-pleno/</loc>
-    <lastmod>2026-12-17T00:00:00+00:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="gl"
-                href="https://distritozero.gal/p/lalin-en-pleno/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="es"
-                href="https://distritozero.gal/es/p/lalin-en-pleno/"
-                />
-  </url><url>
     <loc>https://distritozero.gal/p/primera-publicacion/</loc>
     <lastmod>2026-05-15T00:00:00+00:00</lastmod>
     <xhtml:link
@@ -29,7 +16,7 @@
                 />
   </url><url>
     <loc>https://distritozero.gal/</loc>
-    <lastmod>2026-12-17T00:00:00+00:00</lastmod>
+    <lastmod>2026-05-15T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="gl"
@@ -42,7 +29,7 @@
                 />
   </url><url>
     <loc>https://distritozero.gal/categories/</loc>
-    <lastmod>2026-12-17T00:00:00+00:00</lastmod>
+    <lastmod>2026-05-15T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="gl"
@@ -52,71 +39,6 @@
                 rel="alternate"
                 hreflang="es"
                 href="https://distritozero.gal/es/categories/"
-                />
-  </url><url>
-    <loc>https://distritozero.gal/tags/lal%C3%ADn/</loc>
-    <lastmod>2026-12-17T00:00:00+00:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="gl"
-                href="https://distritozero.gal/tags/lal%C3%ADn/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="es"
-                href="https://distritozero.gal/es/tags/lal%C3%ADn/"
-                />
-  </url><url>
-    <loc>https://distritozero.gal/categories/participaci%C3%B3n-e-transparencia/</loc>
-    <lastmod>2026-12-17T00:00:00+00:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="gl"
-                href="https://distritozero.gal/categories/participaci%C3%B3n-e-transparencia/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="es"
-                href="https://distritozero.gal/es/categories/participaci%C3%B3n-y-transparencia/"
-                />
-  </url><url>
-    <loc>https://distritozero.gal/tags/plenos/</loc>
-    <lastmod>2026-12-17T00:00:00+00:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="gl"
-                href="https://distritozero.gal/tags/plenos/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="es"
-                href="https://distritozero.gal/es/tags/plenos/"
-                />
-  </url><url>
-    <loc>https://distritozero.gal/post/</loc>
-    <lastmod>2026-12-17T00:00:00+00:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="gl"
-                href="https://distritozero.gal/post/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="es"
-                href="https://distritozero.gal/es/post/"
-                />
-  </url><url>
-    <loc>https://distritozero.gal/tags/</loc>
-    <lastmod>2026-12-17T00:00:00+00:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="gl"
-                href="https://distritozero.gal/tags/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="es"
-                href="https://distritozero.gal/es/tags/"
                 />
   </url><url>
     <loc>https://distritozero.gal/categories/opini%C3%B3n/</loc>
@@ -132,8 +54,34 @@
                 href="https://distritozero.gal/es/categories/opini%C3%B3n/"
                 />
   </url><url>
+    <loc>https://distritozero.gal/post/</loc>
+    <lastmod>2026-05-15T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="gl"
+                href="https://distritozero.gal/post/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="https://distritozero.gal/es/post/"
+                />
+  </url><url>
     <loc>https://distritozero.gal/tags/primeira-publicaci%C3%B3n/</loc>
     <lastmod>2026-05-15T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://distritozero.gal/tags/</loc>
+    <lastmod>2026-05-15T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="gl"
+                href="https://distritozero.gal/tags/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="https://distritozero.gal/es/tags/"
+                />
   </url><url>
     <loc>https://distritozero.gal/archives/</loc>
     <lastmod>2024-01-01T00:00:00+00:00</lastmod>
@@ -207,6 +155,18 @@
                 rel="alternate"
                 hreflang="es"
                 href="https://distritozero.gal/es/categories/medio-ambiente/"
+                />
+  </url><url>
+    <loc>https://distritozero.gal/categories/participaci%C3%B3n-e-transparencia/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="gl"
+                href="https://distritozero.gal/categories/participaci%C3%B3n-e-transparencia/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="https://distritozero.gal/es/categories/participaci%C3%B3n-y-transparencia/"
                 />
   </url><url>
     <loc>https://distritozero.gal/privacy/</loc>
