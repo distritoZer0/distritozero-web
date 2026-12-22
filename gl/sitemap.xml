@@ -157,6 +157,18 @@
                 href="https://distritozero.gal/es/categories/medio-ambiente/"
                 />
   </url><url>
+    <loc>https://distritozero.gal/participa/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="gl"
+                href="https://distritozero.gal/participa/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="https://distritozero.gal/es/participa/"
+                />
+  </url><url>
     <loc>https://distritozero.gal/categories/participaci%C3%B3n-e-transparencia/</loc>
     <xhtml:link
                 rel="alternate"
