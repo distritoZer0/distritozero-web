@@ -133,6 +133,18 @@
                 href="https://distritozero.gal/es/categories/administraci%C3%B3n-local/"
                 />
   </url><url>
+    <loc>https://distritozero.gal/es/categories/an%C3%A1lisis/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="gl"
+                href="https://distritozero.gal/categories/an%C3%A1lise/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="https://distritozero.gal/es/categories/an%C3%A1lisis/"
+                />
+  </url><url>
     <loc>https://distritozero.gal/es/search/</loc>
     <xhtml:link
                 rel="alternate"
